@@ -18,6 +18,7 @@
         <!-- <div class="absolute inset-0 bg-white/50"></div> -->
         <!-- <div class="absolute inset-0 bg-linear-to-b from-white/65 via-white/80 to-white/92"></div> -->
       </div>
+      
 
       <div class="relative h-full flex items-center justify-center px-6 pt-16">
         <div class="w-full max-w-5xl">

@@ -58,15 +58,32 @@ function resend() {
 </template>
 
 <style scoped>
-.otp-form { width: 100%; }
+.otp-form {
+  width: 100%;
+}
 
 /* Header */
-.head { margin-bottom: 18px; }
-.title { font-size: 30px; font-weight: 900; color: #0f172a; margin: 0; }
-.sub { margin: 6px 0 0; color: #64748b; font-size: 14px; }
+.head {
+  margin-bottom: 18px;
+}
+.title {
+  font-size: 30px;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 0;
+}
+.sub {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
 
 /* Form */
-.form { display: flex; flex-direction: column; gap: 14px; }
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
 
 .otp-input :deep(input) {
   text-align: center;
@@ -76,7 +93,11 @@ function resend() {
 }
 
 /* Button */
-.btn { border-radius: 12px; font-weight: 800; margin-top: 6px; }
+.btn {
+  border-radius: 12px;
+  font-weight: 800;
+  margin-top: 6px;
+}
 
 /* Footer */
 .footer {
@@ -98,5 +119,7 @@ function resend() {
   cursor: pointer;
   padding: 0;
 }
-.resend:hover { text-decoration: underline; }
+.resend:hover {
+  text-decoration: underline;
+}
 </style>

@@ -16,7 +16,7 @@
             text-by="label"
             value-by="value"
             class="code"
-            style="width: 90px"
+            style="width: 100px"
             :label="t('auth.login.code')"
           />
 
@@ -27,7 +27,7 @@
             :placeholder="t('auth.login.phone_placeholder')"
             inputmode="numeric"
             autocomplete="false"
-            style="width: 200px"
+            style="width: 190px"
           >
             <template #prependInner>
               <VaIcon name="call" color="primary" />
